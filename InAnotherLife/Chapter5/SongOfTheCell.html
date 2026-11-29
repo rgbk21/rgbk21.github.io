@@ -154,7 +154,8 @@
   <div class="index-column">
     <h4>Index</h4>
     <div class="index-entries-container">
-      <a class="index-column-entry" href="#SOTC_Chapter1">Ch0: Background Reading</a>
+      <a class="index-column-entry" href="#SOTC_Chapter0">Ch0: Interesting Links</a>
+      <a class="index-column-entry" href="#SOTC_Chapter-1">Ch-1: Background Reading</a>
       <a class="index-column-entry" href="#SOTC_Chapter1">Ch1: The History and Evolution of Cell</a>
     </div>
   </div>
@@ -163,20 +164,33 @@
 
       <div>
         This page contains my notes from the following books: <br>
-        a) Song of the Cell - Siddharth Mukherjee<br>
+        a) Song of the Cell - Siddhartha Mukherjee<br>
       </div>
 
       <br>
       Index:
       <br>
-      Chapter 1: <a href="#SOTC_Chapter0">Background Reading</a> <br>
+      Chapter 0: <a href="#SOTC_Chapter0">Interesting Links</a> <br>
+      Chapter -1: <a href="#SOTC_Chapter-1">Background Reading</a> <br>
       Chapter 1: <a href="#SOTC_Chapter1">Introduction: We Shall Always Return to the Cell</a> <br>
 
       <hr>
-      <div id="SOTC_Chapter0" class="chapter index-column-link">Chapter 0: Background Reading</div>
+      <div id="SOTC_Chapter0" class="chapter index-column-link">Chapter 0: Interesting Links</div>
+      <hr>
+
+      <div class="textual-content">
+        <div class="sub-heading">Resources</div>
+        <div>
+          - <a href="https://www.nytimes.com/2026/11/18/science/ai-virtual-human-cells.html?unlocked_article_code=1.UFE.XWjp.qjwkbYmU9_sU&smid=url-share">NYT: How Virtual Cells Could Transform
+          Medicine</a> <br>
+        </div>
+      </div>
+
+      <hr>
+      <div id="SOTC_Chapter-1" class="chapter index-column-link">Chapter -1: Background Reading</div>
       <hr>
       <div class="textual-content">
-        <div class="sub-heading">Antigen</div>
+        <div class="sub-heading" id="Chapter-1_Antigen">Antigen</div>
         <div>
           - An antigen is any substance that the immune system can recognize and respond to. It's a "target" that a T cell or antibody can latch onto. Most antigens are proteins, but they can also be
           sugars, fats, or other molecules, and they can sit on the surface of a germ, float free in the blood, or be displayed on a cell. <br>
@@ -184,51 +198,75 @@
           targets).
         </div>
 
-        <div class="sub-heading">Antigen-Presenting Cell</div>
+        <div class="sub-heading" id="Chapter-1_APC">Antigen-Presenting Cell</div>
         <div>
           - Antigen-presenting cell (APC) is a job title for any cell that shows antigens to T cells. It collects a target (such as a piece of a virus), chops it into peptide fragments, and displays
           them on its MHC "display stands" so T cells can inspect them. There are several kinds of APCs, and the dendritic cell is one of them.
         </div>
 
-        <div class="sub-heading">Dendritic Cells</div>
+        <div class="sub-heading" id="Chapter-1_DendriticCells">Dendritic Cells</div>
         <div>
           - A dendritic cell one of the most important kinds of an Antigen-presenting cell. <br>
           - It's a scout that lives in tissues like the skin, the lining of the gut, and the lungs, where germs are most likely to enter. It has branching arms, which help it grab material from its
           surroundings. <br>
-          <ol>
-            <li>The dendritic cell swallows pieces of the invader, which are the antigens.</li>
-            <li>It breaks them down into peptides and puts them on its MHC display stands.</li>
-            <li>It travels to a lymph node, where many T cells pass through.</li>
-            <li>It holds the peptides up for T cells to inspect. A T cell whose receptor fits one of them can then become activated.</li>
-          </ol>
-
-
+          - It performs the following functions: <br>
+          a) The dendritic cell swallows pieces of the invader, which are the antigens. <br>
+          b) It breaks them down into peptides and puts them on its MHC display stands. <br>
+          c) It travels to a lymph node, where many T cells pass through. <br>
+          d) It holds the peptides up for T cells to inspect. A T cell whose receptor fits one of them can then become activated. <br>
+          - Note that it is not the job of the T cells to detect danger. The T cells perform one job: recognize an intruder, but don't react to self. The training in the thymus that the T cell
+          undergoes doesn't train it to recognize danger. For this reason, a T cell can't tell if the foreign peptide that it has detected comes from a harmless pollen grain, or a deadly virus. All
+          it knows is that the peptide isn't self. It is the job of the dendritic cell to actually detect danger. <br>
+          - Dendritic cells are innate immune cells (the fast, general-purpose first responders, as opposed to the slow, highly specific T and B cells). They aren't trained in the thymus or anywhere
+          else. Their sensors are inherited in your DNA, shaped by millions of years of evolution.
         </div>
 
-        <div class="sub-heading">T Cells</div>
+        <div class="sub-heading" id="Chapter-1_MHC">MHC - Major Histocompatibility Complex</div>
+        <div>
+          - MHC is a family of proteins that sit on the sruface of nearly all our cells. <br>
+          - They act like display stands, holding small fragments of proteins called peptides (amino acids, the building blocks of proteins). <br>
+          - They show these peptides to any passing immune cells. <br>
+          - There are two main types of MHC: <br>
+          <ul>
+            <li>
+              MHC Class 1: <br>
+              - These are found on every cell of your body. <br>
+              - Their job is to display peptides made inside the cell. So if a virus is hiding, viral fragments appear on the surface. <br>
+              - This is read by CD8 T Cells (killer T cells) which destroy the infected or abnormal cells.
+            </li>
+            <li>
+              MHC Class 2: <br>
+              - These are found mainly on <a href="#Chapter-1_APC">Antigen Presenting Cells</a> like <a href="#Chapter-1_DendriticCells">Dendritic Cells</a>. <br>
+              - Dendritic cells swallow other cells and display fragments of the engulfed cell on the outside. <br>
+              - This is rad by CD4 T Cells (helper T cells) which coordinate the immune response by releasing cytokines.
+            </li>
+          </ul>
+        </div>
+
+        <div class="sub-heading" id="Chapter-1_TCells">T Cells</div>
         <div>
           - T cells (T lymphocytes) are a type of white blood cell central to adaptive immunity - your body's targeted defense against pathogens (like viruses and bacteria) and abnormal cells (such as
           cancer cells). Originating as stem cells in the bone marrow, they travel to the thymus to mature and undergo selection - which is where the "T" comes from. <br>
 
           <p class="inline-heading">How are T Cells able to detect invaders if they have never seen them before?</p><br>
-          1) Step 1: Make a huge number of random receptors: <br>
+          Step 1: Make a huge number of random receptors: <br>
           - Each developing T cell builds its own TCR (the receptor on its surface) by V(D)J recombination (a process that shuffles and splices gene segments, the DNA pieces that code for parts of the
           receptor, in a random combination). <br>
           - Every developing T cell ends up with a different receptor shape, and nothing guides this process. It doesn't know about any germ. <br>
           - A single person carries on the order of 100 million or more distinct ones, spread across roughly 100 billion T cells. <br>
 
-          2) Step 2: Remove the ones that react to self: <br>
+          Step 2: Remove the ones that react to self: <br>
           - This is the thymus training from point a. Because the shapes are random, many will fit the body's own peptides, and those T cells are deleted or turned into regulatory T cells (the
           peacekeeper cells). <br>
           - The thymus doesn't teach T cells anything. It throws away the dangerous ones. <br>
 
-          3) Step 3: What's left is a random collection, and it's good enough: <br>
+          Step 3: What's left is a random collection, and it's good enough: <br>
           - The surviving T cells haven't been shaped to match any invader. But the invader's peptides are different from the body's peptides, and with so many random receptors, some of them will
           happen to fit. <br>
           - A given peptide is typically matched by only a handful of T cells out of the whole body, perhaps one in a hundred thousand to one in a million. That's enough. <br>
           - Because each TCR loosely recognizes many similar peptides, the real coverage is better than the raw numbers suggest. <br>
 
-          4) Step 4: Finding and amplifying the match: <br>
+          Step 4: Finding and amplifying the match: <br>
           - A dendritic cell displays the invader's peptides in a lymph node, where an enormous number of different T cells pass through, each checking whether its receptor fits. <br>
           - When a rare matching T cell finds it, that T cell multiplies into a clone. This is called clonal selection (the immune system picks the few cells that fit and copies them many times). <br>
           - This is also why your first infection with a new germ takes several days to bring under control. The system must find the rare matching T cells and grow them into an army. The memory cells
@@ -254,27 +292,56 @@
           b) When the T Cells do detect a foreign invader, how do they do it? <br>
           c) Once the invader has been detected, what steps does the body take such that the mechanism being used to attack the invader cells doesn't end up attacking the "self" cells as well? <br>
           d) While the immune response is ongoing, can the cancer cells evolve to inherit this mechanism in order to avert detection? <br>
-          e) Can we create molecules that would strip away the invader cells cloaking mechanism that they inherit?
+          e) Can we create molecules that would strip away the invader cells cloaking mechanism that they inherit? <br>
 
+          <br>
+          Let's try and answer these questions one-by-one. <br>
+          <p class="inline-heading">1) What mechanism does the T Cell use to distinguish between cells of the "self" vs. a foreign invader?</p>1) <br>
+          - See <a href="#Chapter-1_TCells">T Cells section above</a>. <br>
+          - TLDR: The "self vs. foreign" distinction is learned during T cell training in the thymus. A T cell must be able to recognize the body's own peptides fragments (short chunks of proteins,
+          the building blocks cells are made of). If it can't, it's useless and is made to die. Secondly, if a T cell reacts too strongly to the body's own peptides, it is destroyed. Roughly 95% of
+          the T cells are rejected during the cell training procedure. <br>
+          - What is thus left are T cells that ignore normal body peptides but may react to peptides they were never tested against. So T cells actually detect unfamiliar peptides. That's also
+          why they can attack cancer cells, whose mutations create unusual peptides called <i>neoantigens</i> (new, abnormal protein fragments found only on cancer cells). <br>
 
-          <ol>
-            <li>
-              a) What mechanism does the T Cell use to distinguish between cells of the "self" vs. a foreign invader? <br>
-              TL;DR: <br>
-              - The "self vs. foreign" distinction is learned during T cell training in the thymus. A T cell must be able to recognize the body's own peptides fragments (short chunks of proteins, the
-              building blocks cells are made of). If it can't, it's useless and is made to die. Secondly, if a T cell reacts too strongly to the body's own peptides, it is destroyed. Roughly 95% of
-              the T cells are rejected during the cell training procedure. <br>
-              - What is thus left are T cells that ignore normal body peptides but may react to peptides they were never tested against. So T cells actually detect unfamiliar peptides. That's also
-              why they can attack cancer cells, whose mutations create unusual peptides called <i>neoantigens</i> (new, abnormal protein fragments found only on cancer cells).
-            </li>
-            <li>
-              How T cells detect an invader? <br>
-              - A dendritic cell picks up pieces of the invader and then travels to a lymph node and displays the pieces on the MHC. <br>
-              - T cells have a T cell receptor, or TCR (a molecular "hook" on its surface, shaped to fit one specific target). <br>
-              - The first signal is the TCR matching
-            </li>
-          </ol>
+          <p class="inline-heading">2) When the T Cells do detect a foreign invader, how do they do it? </p><br>
+          - A dendritic cell picks up pieces of the invader and then travels to a lymph node and displays the pieces on the MHC. <br>
+          - T cells have a T cell receptor, or TCR (a molecular "hook" on its surface, shaped to fit one specific target). <br>
+          - The T cell "checks" the <a href="#Chapter-1_MHC">MHC</a> on a cell by touching it with its TCR. If the displayed peptide is normal, the T cell ignores it. If it's from a virus, bacterium,
+          or cancer-related protein, the T cell activates. This is Signal 1. <br>
+          - The T Cell needs a second confirmation that the threat is real. This comes from another protein present on the T cell called CD28. This binds with a B7 protein present on the dendritic
+          cell. In <a href="#Chapter-1_DendriticCells">Dendritic cells</a> we saw how it is the job of the Dendritic cells to detect the danger. The more danger it detects, the stronger the B7
+          protein, the higher the chance that the second signal gets triggered. <br>
+          - Now fully activated, the T cell multiplies into a large clone (an army of identical cells, all aimed at the same target). These cells travel to the infection or tumor. Killer T cells
+          destroy any cell showing the matching peptide. <br>
 
+          <p class="inline-heading">3) Once the invader has been detected, what steps does the body take such that the mechanism being used to attack the invader cells doesn't end up attacking the
+            "self" cells as well?</p> <br>
+          - There's a number of safety layers. <br>
+          a) Targeted delivery: killer T cells release their toxic payload only into the tight contact point with their target, which protects neighboring cells. <br>
+          b) Thymus training and two-signal requirement we looked at above. <br>
+          c) Checkpoint receptors: built-in brakes on T cells that stop them from overreacting. (CTLA-4, PD-1 - a brake receptor that, when it binds the protein PD-L1 found on many normal cells, tells
+          the T cell to stop attacking) <br>
+
+          <p class="inline-heading">4) While the immune response is ongoing, can the cancer cells evolve to inherit this mechanism in order to avert detection? </p><br>
+          - Yes, and they do. This process is called cancer immunoediting (the immune system kills the most visible cancer cells first, so the ones that survive and multiply are those that are better
+          at hiding or fighting back). <br>
+          a) Hijacking the brakes: cancer cells display PD-L1 (the "stand down" signal described above) so attacking T cells switch themselves off. <br>
+          b) Hiding the target: cancer cells may stop showing MHC class I, for instance through mutations in B2M (a protein needed to assemble MHC class I on the cell surface). Without MHC, T cells
+          have nothing to inspect. <br>
+          c) ... and other ways. <br>
+
+          <p class="inline-heading">5) Can we create molecules that would strip away the invader cells cloaking mechanism that they inherit? </p><br>
+          - Yes. <br>
+          - Immune checkpoint inhibitors (drugs that block the brakes described above so T cells can attack again) are made from antibodies (lab-made versions of the Y-shaped proteins the immune
+          system uses to latch onto specific targets). Technically, they don't remove the cloak from the cancer cell. They block the stop signal from reaching the T cell, or release the brake on the T
+          cell itself. <br>
+          - Examples: Anti-CTLA-4, Anti-PD-1, Anti-PD-L1, Anti-LAG-3. <br>
+          - Other strategies target cancer's other escape routes, and many are still in clinical trials (tests in human patients): <br>
+          a) CAR-T cells (a patient's own T cells, genetically engineered to recognize cancer without needing MHC). <br>
+          b) Bispecific antibodies (engineered antibodies with two "arms," one grabbing a T cell and one grabbing a cancer cell, forcing them together). <br>
+          c) Personalized neoantigen vaccines (treatments made from a patient's own tumor mutations, to train T cells to hunt those specific abnormal peptides). <br>
+          d) Drugs that block TGF-β or help restore MHC display on cancer cells. <br>
         </div>
       </div>
 
