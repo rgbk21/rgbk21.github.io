@@ -25,8 +25,46 @@
   padding-top: 8px;
   padding-bottom: 8px;
 }
-.index-entries-container .index-column-entry:last-child {
+/* Only the last top-level item gets the bottom gap, not the last link inside each collapsible group. */
+.index-entries-container > .index-column-entry:last-child,
+.index-entries-container > .index-group:last-child {
   margin-bottom: 32px;
+}
+
+/* --- Collapsible groups (one level of nesting) ---
+   Wrap entries in <details class="index-group"><summary class="index-group-title">Title</summary> ...entries... </details>.
+   Groups start collapsed; add the `open` attribute to <details> to start one expanded. */
+.index-group-title {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 500;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #10ffff;
+  list-style: none; /* Hide the browser's default triangle (Firefox, Chrome) */
+}
+.index-group-title::-webkit-details-marker {
+  display: none; /* Hide the default triangle (Safari) */
+}
+/* Chevron on the left: a square with two borders, rotated to point right. */
+.index-group-title::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  margin: 0 10px 0 2px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease-in-out;
+}
+.index-group[open] > .index-group-title::before {
+  transform: rotate(45deg); /* Point down when expanded */
+}
+/* Highlight the group title when the section currently on screen is inside it. */
+.index-group:has(.index-column-entry.active) > .index-group-title {
+  background-color: lightblue;
 }
 
 .content-column {
