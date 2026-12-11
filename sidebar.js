@@ -26,7 +26,9 @@ const indexEntries = document.querySelectorAll('.index-column-entry');
 function syncSidebarActiveItem() {
   if (contentTargets.length === 0) return;
 
-  let activeTarget = contentTargets[0];
+  // No fallback to the first section: if nothing has scrolled past the trigger line yet
+  // (e.g. we are still at the top of the page), no entry should be highlighted.
+  let activeTarget = null;
   // Define a trigger line 20% down from the top of the viewport
   const triggerPoint = window.innerHeight * 0.2;
 
@@ -38,9 +40,9 @@ function syncSidebarActiveItem() {
     }
   });
 
+  indexEntries.forEach(link => link.classList.remove('active'));
   if (activeTarget) {
     const currentId = activeTarget.getAttribute('id');
-    indexEntries.forEach(link => link.classList.remove('active'));
     const matchingIndexEntry = document.querySelector(`.index-column-entry[href="#${currentId}"]`);
     if (matchingIndexEntry) {
       matchingIndexEntry.classList.add('active');
@@ -141,6 +143,10 @@ const observer = new IntersectionObserver((entries) => {
       if (matchingIndexEntry) {
         matchingIndexEntry.classList.add('active');
       }
+    } else if (entry.target === contentTargets[0] && entry.boundingClientRect.top > 0) {
+      // The first section has moved back down below the trigger zone, i.e. the user scrolled
+      // back above it to the top of the page. No section is in view any more, so clear the highlight.
+      indexEntries.forEach(link => link.classList.remove('active'));
     }
   });
 }, observerOptions);
