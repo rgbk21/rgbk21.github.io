@@ -186,6 +186,16 @@ hr {
   border: 1px solid #dee2e6;
 }
 
+.book-quote {
+  margin: 10px 0 10px 8px;
+  padding-left: 14px;
+  border-left: 2px solid #999;
+  background-color: #faf7f0;
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #444;
+}
+
 /*****************************************************************************************/
 /* Scroll to top button */
 /*****************************************************************************************/
