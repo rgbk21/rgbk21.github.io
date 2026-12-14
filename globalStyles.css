@@ -187,7 +187,7 @@ hr {
 }
 
 .book-quote {
-  margin: 10px 0 10px 8px;
+  margin: 10px 0 10px 0;
   padding-left: 14px;
   border-left: 2px solid #999;
   background-color: #faf7f0;
