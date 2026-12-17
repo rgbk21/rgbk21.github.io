@@ -195,6 +195,10 @@ hr {
   font-style: italic;
   color: #444;
 }
+.book-quote .no-italic {
+  font-style: normal;
+}
+
 
 /*****************************************************************************************/
 /* Scroll to top button */
